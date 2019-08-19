@@ -12,3 +12,4 @@ Erste Stelle der Gebäude-ID beschreibt den Zweck des Gebäudes.
 * 5: Unbekannt
 * 6: Industrie
 * 7: Forschung
+* 8: Infrastruktur
